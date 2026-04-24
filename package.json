@@ -1,0 +1,29 @@
+{
+  "name": "@zegocloud/auto-web",
+  "version": "1.0.0",
+  "description": "Multi-tab web automation CLI based on Midscene.js",
+  "main": "src/index.js",
+  "bin": {
+    "auto-web": "./bin/auto-web"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@midscene/core": "^1.7.5",
+    "@midscene/shared": "^1.7.5",
+    "@midscene/web": "^1.7.5",
+    "puppeteer-core": "^24.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "keywords": [
+    "automation",
+    "web",
+    "testing",
+    "midscene",
+    "multi-tab",
+    "browser"
+  ],
+  "author": "ZEGO",
+  "license": "MIT"
+}
