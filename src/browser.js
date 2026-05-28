@@ -90,6 +90,10 @@ const browserManager = {
       "--use-mock-keychain",
       "--window-size=1280,800",
       "--force-color-profile=srgb",
+      // 自动授予媒体权限（麦克风、摄像头、屏幕共享）
+      "--use-fake-device-for-media-stream",
+      "--use-fake-ui-for-media-stream",
+      "--autoplay-policy=no-user-gesture-required",
     ];
 
     const proc = spawn(chromePath, args, {

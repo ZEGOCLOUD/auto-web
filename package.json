@@ -1,6 +1,6 @@
 {
   "name": "@zegocloud/auto-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Multi-tab web automation CLI based on Midscene.js",
   "main": "src/index.js",
   "bin": {
